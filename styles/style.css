@@ -1,0 +1,46 @@
+html {
+  background-color: #FAFAFA;
+}
+
+body {
+  margin: auto;    
+}
+
+p, a, h1 {
+  margin-block: 0;
+}
+
+.main {
+  margin: 8px auto;
+  max-width: 500px;  
+}
+
+.block {
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;  
+  background-color: #fff;
+}
+
+.header {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.description {
+  margin-bottom: 16px;
+  text-align: justify;
+  font-family: Arial, Helvetica, sans-serif;  
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;  
+}
+
+.link {
+  display: block;
+  text-align: right;
+  text-decoration: none;
+  color: #0066CF;
+}
